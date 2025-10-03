@@ -1,0 +1,14 @@
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\bin\Debug\net9.0\DesignPrinciplesDemo.exe
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\bin\Debug\net9.0\DesignPrinciplesDemo.deps.json
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\bin\Debug\net9.0\DesignPrinciplesDemo.runtimeconfig.json
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\bin\Debug\net9.0\DesignPrinciplesDemo.dll
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\bin\Debug\net9.0\DesignPrinciplesDemo.pdb
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\obj\Debug\net9.0\DesignPrinciplesDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\obj\Debug\net9.0\DesignPrinciplesDemo.AssemblyInfoInputs.cache
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\obj\Debug\net9.0\DesignPrinciplesDemo.AssemblyInfo.cs
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\obj\Debug\net9.0\DesignPrinciplesDemo.csproj.CoreCompileInputs.cache
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\obj\Debug\net9.0\DesignPrinciplesDemo.dll
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\obj\Debug\net9.0\refint\DesignPrinciplesDemo.dll
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\obj\Debug\net9.0\DesignPrinciplesDemo.pdb
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\obj\Debug\net9.0\DesignPrinciplesDemo.genruntimeconfig.cache
+C:\Users\Karolina\design-principles\DesignPrinciplesDemo\obj\Debug\net9.0\ref\DesignPrinciplesDemo.dll
